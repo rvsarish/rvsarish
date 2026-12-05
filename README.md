@@ -1,139 +1,81 @@
-<picture>
-  <source media="(max-width: 640px)" srcset="./assets/profile-cover-mobile.svg">
-  <img src="./assets/profile-cover.svg" width="100%" alt="Sarish R V — Solution Engineer at Juspay, working across payment orchestration, production incidents, and system reliability">
-</picture>
-
-**Solution Engineer at Juspay · Bengaluru**  
-Payment orchestration · Production incidents · Reliability
-
-## What I work on
-
-**Juspay · Solution Engineer**  
-**Jul 2025 — Present · Bengaluru**
-
-- **Payment orchestration:** Follow payment requests across connected systems.
-- **Production incidents:** Investigate system behavior, evidence, and technical failures.
-- **System reliability:** Understand dependencies and the conditions that support dependable payment infrastructure.
-
-## Payment flow
+# Sarish R V
 
 <picture>
-  <source media="(max-width: 640px)" srcset="./assets/payment-flow-mobile.svg">
-  <img src="./assets/payment-flow.svg" width="100%" alt="Conceptual payment sequence: application request, orchestration, routed processing, payment result, and application response">
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/v2/hero-dark-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v2/hero-dark.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v2/hero-mobile.svg">
+  <img src="./assets/v2/hero.svg" width="100%" alt="">
 </picture>
 
-<sub>A general payment sequence—not Juspay's internal architecture.</sub>
+## Current focus
 
-## Technologies
+I’m a **Product Solution Engineer at Juspay**, based in Bengaluru, working in **Business Reliability Engineering (BRE)**. I investigate merchant payment anomalies, reconstruct transaction behavior, and coordinate resolution with payment partners and engineering teams.
 
-**Payment engineering**  
-Payment orchestration · Payment infrastructure · Incident analysis · Reliability · Troubleshooting
+- **Payment reliability triage:** Investigate success-rate changes, volume anomalies, and failures across payment methods and dependencies.
+- **Production incident analysis:** Use transaction timelines and system evidence to distinguish technical failures from valid asynchronous or lifecycle behavior.
+- **Escalation and closure:** Coordinate with payment partners and engineering teams, communicate findings, and track issues through resolution.
+- **Analysis and automation:** Build Python and BigQuery workflows that extract and organize transaction evidence for investigation.
 
-**Backend**
-<p>
-  <img src="./assets/icons/nodejs.svg" alt="Node.js" title="Node.js" height="24" align="middle">
-  <img src="./assets/icons/express.svg" alt="Express.js" title="Express.js" height="24" align="middle">
-  &nbsp; REST APIs · JWT
-</p>
+## Selected research
 
-**Frontend**
-<p>
-  <img src="./assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" height="24" align="middle">
-  <img src="./assets/icons/html5.svg" alt="HTML" title="HTML" height="24" align="middle">
-  <img src="./assets/icons/css.svg" alt="CSS" title="CSS" height="24" align="middle">
-  <img src="./assets/icons/react.svg" alt="React" title="React" height="24" align="middle">
-  <img src="./assets/icons/angular.svg" alt="Angular" title="Angular" height="24" align="middle">
-  <img src="./assets/icons/ionic.svg" alt="Ionic" title="Ionic" height="24" align="middle">
-  <img src="./assets/icons/styled-components.svg" alt="Styled Components" title="Styled Components" height="24" align="middle">
-</p>
+**[Enhanced E-Waste Classification Through Masked Generative Transformers](https://ieeexplore.ieee.org/document/11040702)**<br>
+IEEE Xplore · 6th International Conference on Innovative Trends in Information Technology (ICITIIT 2025)
 
-**Data**
-<p>
-  <img src="./assets/icons/mongodb.svg" alt="MongoDB" title="MongoDB" height="24" align="middle">
-  <img src="./assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="24" align="middle">
-  <img src="./assets/icons/mysql.svg" alt="MySQL" title="MySQL" height="24" align="middle">
-</p>
+Co-authored research exploring masked generative transformers for noisy or partially obscured e-waste images. The approach learns to reconstruct missing visual information to support component classification.
 
-**Cloud and tools**
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/aws-dark.svg">
-    <img src="./assets/icons/aws.svg" alt="AWS" title="AWS" height="24" align="middle">
-  </picture>
-  <img src="./assets/icons/azure.svg" alt="Microsoft Azure" title="Microsoft Azure" height="24" align="middle">
-  <img src="./assets/icons/google-cloud.svg" alt="Google Cloud" title="Google Cloud" height="24" align="middle">
-  <img src="./assets/icons/vercel.svg" alt="Vercel" title="Vercel" height="24" align="middle">
-  <img src="./assets/icons/git.svg" alt="Git" title="Git" height="24" align="middle">
-  <img src="./assets/icons/github.svg" alt="GitHub" title="GitHub" height="24" align="middle">
-  <img src="./assets/icons/postman.svg" alt="Postman" title="Postman" height="24" align="middle">
-</p>
+## How I investigate
 
-**Core foundations**  
-Data structures · Algorithms · Problem-solving
+1. **Frame the problem.** Establish expected lifecycle behavior, then scope the affected payment stages, methods, and dependencies.
+2. **Reconstruct the evidence.** Correlate identifiers, timestamps, and state changes across system boundaries while separating observations from hypotheses.
+3. **Test the explanation.** Look for evidence that challenges the leading theory and narrow the behavior to a responsible boundary.
+4. **Drive closure.** Bring in the appropriate owner, communicate impact and uncertainty, confirm the outcome, and record follow-up work.
 
-## Earlier experience
+## Technical foundation
 
-<img src="./assets/icons/ticket-buddy.png" height="25" align="middle" alt="Ticket Buddy logo"> **Ticket Buddy · Full-stack Developer**  
-Oct 2024 — Jan 2025  
-MERN applications · Backend services · UI improvements · AWS · GCP
+**Reliability and data analysis**<br>
+Python · BigQuery · Transaction analysis · Incident triage · PostgreSQL · MongoDB · MySQL
 
-<img src="./assets/icons/tecnonauts.jpg" height="25" align="middle" alt="Tecnonauts Technology Services logo"> **Tecnonauts Technology Services · Full-stack Developer**  
-Jun — Jul 2024  
+**Application engineering**<br>
+JavaScript · Node.js · Express · React · REST APIs · JWT
+
+**Cloud and additional experience**<br>
+AWS · Microsoft Azure · Google Cloud · Angular · Ionic · Git · GitHub · Postman
+
+My full-stack foundation helps me investigate behavior across APIs, services, and data stores; my reliability work adds the operational discipline needed to explain anomalies and coordinate their resolution.
+
+## Experience
+
+**Juspay · Product Solution Engineer**<br>
+Jul 2025 — Present · Business Reliability Engineering · Bengaluru
+
+**Juspay · Product Solution Engineer Intern**<br>
+Jan 2025 — Jun 2025 · Bengaluru<br>
+Payment incident investigation · Transaction analysis
+
+**Ticket Buddy · Full-stack Developer · Internship**<br>
+Oct 2024 — Jan 2025<br>
+MERN applications · Backend services · UI improvements · AWS · Google Cloud
+
+**Tecnonauts Technology Services · Full-stack Developer**<br>
+Jun — Jul 2024<br>
 React interfaces · Backend API integrations · Node.js · PostgreSQL · Azure
 
-<details>
-<summary><strong>Earlier roles · 2023–2024</strong></summary>
+**Earlier roles · 2023–2024**<br>
+PwC Cloud &amp; Digital Launchpad · Shocals Enterprises · NinjaBytes · TechnoHacks EduTech<br>
+Cloud and software programs · Web applications · REST APIs · Frontend and backend integrations
 
-<img src="./assets/icons/shocals.png" height="25" align="middle" alt="Shocals Enterprises logo"> **Shocals Enterprises · Feb — Mar 2024**  
-Angular · Ionic · JWT authentication · PostgreSQL
+## Education and credentials
 
-<img src="./assets/icons/company.svg" height="25" align="middle" alt="Company"> **NinjaBytes · Dec 2023 — Jan 2024**  
-Portfolio websites · REST APIs · React · Node.js
+**B.Tech, Information Technology**<br>
+St. Joseph’s College of Engineering · 2021–2025
 
-<img src="./assets/icons/technohacks.jpg" height="25" align="middle" alt="TechnoHacks EduTech logo"> **TechnoHacks EduTech · Jun — Jul 2023**  
-Educational web applications · Frontend development · Backend integrations
+**Problem-solving**<br>
+[650+ problems solved on LeetCode](https://leetcode.com/u/sarishrv/)
 
-</details>
+**Selected credentials**<br>
+GitHub Foundations · Microsoft Azure Fundamentals (AZ-900) · IBM Full Stack Software Developer<br>
+Google Cloud Computing Foundations, NPTEL — Top 5% · Cisco Networking Basics
 
-## Reference shelf
+## Connect
 
-<p>
-  <img src="./assets/icons/leetcode.svg" alt="LeetCode" height="21" align="middle">
-  <strong>650+ problems solved</strong> · <a href="https://leetcode.com/u/sarishrv/">LeetCode ↗</a><br>
-  <img src="./assets/icons/github.svg" alt="GitHub" height="21" align="middle"> GitHub Foundations<br>
-  <img src="./assets/icons/azure.svg" alt="Microsoft Azure" height="21" align="middle"> Microsoft Azure Fundamentals (AZ-900)<br>
-  <img src="./assets/icons/ibm.svg" alt="IBM" height="21" align="middle"> IBM Full Stack Software Developer — Coursera
-</p>
-
-**Education**  
-B.Tech · Information Technology  
-St. Joseph's College of Engineering · 2021–2025
-
-## GitHub activity
-
-**On GitHub since September 2023** · **[YOLO achievement ↗](https://github.com/rvsarish?achievement=yolo&tab=achievements)**
-
-<p align="center">
-  <a href="https://github.com/rvsarish">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rvsarish&amp;theme=github_dark">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rvsarish&amp;theme=github" alt="Sarish R V's live GitHub statistics, including commits and pull requests">
-    </picture>
-  </a>
-  <br>
-  <a href="https://github.com/rvsarish?tab=followers">
-    <img src="https://img.shields.io/github/followers/rvsarish?label=Followers&amp;logo=github&amp;color=0561e2&amp;style=flat" alt="Live GitHub follower count">
-  </a>
-  &nbsp;
-  <a href="https://github.com/rvsarish">
-    <img src="https://komarev.com/ghpvc/?username=rvsarish&amp;label=PROFILE%20VIEWS&amp;color=0561e2&amp;style=flat" alt="GitHub profile views">
-  </a>
-</p>
-
-## Find me elsewhere
-
-<p>
-  <a href="https://www.linkedin.com/in/sarishrv/"><img src="./assets/icons/linkedin.svg" height="21" align="middle" alt=""> <strong>LinkedIn ↗</strong></a>
-  &nbsp; &nbsp;
-  <a href="https://github.com/rvsarish"><img src="./assets/icons/github.svg" height="21" align="middle" alt=""> <strong>GitHub ↗</strong></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/sarishrv/) · [GitHub](https://github.com/rvsarish) · [LeetCode](https://leetcode.com/u/sarishrv/)
