@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="474" viewBox="0 0 390 474" role="img" aria-labelledby="title desc">
+  <title id="title">Sarish R V — Product Solution Engineer, Juspay Business Reliability Engineering</title>
+  <desc id="desc">Payment engineering profile covering orchestration, transaction states, authorization, capture, settlement, idempotency, and reconciliation.</desc>
+  <defs>
+    <clipPath id="card"><rect width="390" height="474" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="390" height="474" fill="#101714"/>
+    <rect y="244" width="390" height="230" fill="#19372e"/>
+  </g>
+  <path d="M24 31H64" stroke="#72ddb6" stroke-width="4"/>
+  <circle cx="74" cy="31" r="4" fill="#72ddb6"/>
+  <text x="21" y="86" fill="#eff6f2" font-family="Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.4">SARISH R V</text>
+  <text x="24" y="123" fill="#72ddb6" font-family="Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="19" font-weight="600">Product Solution Engineer</text>
+  <text x="24" y="150" fill="#a9b8b1" font-family="Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">Juspay · Business Reliability Engineering</text>
+  <text x="24" y="190" fill="#eff6f2" font-family="Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="500">Payment reliability, from signal</text>
+  <text x="24" y="217" fill="#eff6f2" font-family="Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="500">to resolution.</text>
+  <path d="M48 282V430" stroke="#416b5c" stroke-width="2"/>
+  <circle cx="48" cy="282" r="14" fill="#19372e" stroke="#72ddb6" stroke-width="1.5"/>
+  <circle cx="48" cy="356" r="14" fill="#19372e" stroke="#72ddb6" stroke-width="1.5"/>
+  <circle cx="48" cy="430" r="14" fill="#19372e" stroke="#72ddb6" stroke-width="1.5"/>
+  <text x="48" y="286" text-anchor="middle" fill="#72ddb6" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">1</text>
+  <text x="48" y="360" text-anchor="middle" fill="#72ddb6" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">2</text>
+  <text x="48" y="434" text-anchor="middle" fill="#72ddb6" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">3</text>
+  <text x="78" y="280" fill="#f3f7f5" font-family="Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="650" letter-spacing=".6">ORCHESTRATION</text>
+  <text x="78" y="303" fill="#c6d9d0" font-family="Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16">Routing and gateway handoffs</text>
+  <text x="78" y="354" fill="#f3f7f5" font-family="Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="650" letter-spacing=".6">TRANSACTION STATES</text>
+  <text x="78" y="377" fill="#c6d9d0" font-family="Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16">Authorize → capture → settle</text>
+  <text x="78" y="428" fill="#f3f7f5" font-family="Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="650" letter-spacing=".6">PAYMENT RELIABILITY</text>
+  <text x="78" y="451" fill="#c6d9d0" font-family="Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16">Idempotency and reconciliation</text>
+</svg>
