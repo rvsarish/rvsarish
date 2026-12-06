@@ -1,0 +1,140 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>README preview</title><style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#1f2328;--line:#d1d9e0;--soft:#f6f8fa}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1117;--ink:#e6edf3;--line:#30363d;--soft:#161b22}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:896px;margin:auto;padding:24px 16px}img{max-width:100%;height:auto}picture>img[width="100%"]{display:block}
+h2{border-bottom:1px solid var(--line);padding-bottom:.3em;margin-top:36px}a{color:#4493f8}
+table{border-collapse:collapse;display:block;overflow:auto}td,th{border:1px solid var(--line);padding:6px 12px}
+code{background:var(--soft);border-radius:6px;padding:.2em .45em;font-size:85%;line-height:2.1}pre{overflow:auto}summary{cursor:pointer}</style><main><div align="center">
+<p><picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/v4/hero-dark-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v4/hero-dark.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v4/hero-light-mobile.svg">
+  <img src="./assets/v4/hero-light.svg" width="100%" alt="Sarish R V, Product Solution Engineer at Juspay, Business Reliability Engineering, Bengaluru">
+</picture></p>
+<p><a href="https://www.linkedin.com/in/sarishrv/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/btn-linkedin-dark.svg"><img src="./assets/v4/btn-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>
+<a href="https://github.com/rvsarish"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/btn-github-dark.svg"><img src="./assets/v4/btn-github-light.svg" height="44" alt="GitHub"></picture></a>
+<a href="https://leetcode.com/u/sarishrv/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/btn-leetcode-dark.svg"><img src="./assets/v4/btn-leetcode-light.svg" height="44" alt="LeetCode"></picture></a></p>
+</div>
+<h2>👋 About me</h2>
+<p>I’m a <strong>Product Solution Engineer at Juspay</strong> in <strong>Business Reliability Engineering</strong>. I investigate merchant payment anomalies, reconstruct transaction behavior, and coordinate resolution with payment partners and engineering teams. My full-stack background helps me follow a problem across APIs, services and data stores.</p>
+<h2>💳 Payment lifecycle</h2>
+<p><picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/v4/lifecycle-dark-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v4/lifecycle-dark.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v4/lifecycle-light-mobile.svg">
+  <img src="./assets/v4/lifecycle-light.svg" width="100%" alt="Payment lifecycle: initiate, authenticate, authorize, capture, settle, reconcile">
+</picture></p>
+<details>
+<summary><b>What can go wrong at each stage, and what to check</b></summary>
+<p><br></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Stage</th>
+<th style="text-align: left;">Typical symptom</th>
+<th style="text-align: left;">First checks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Initiate</strong></td>
+<td style="text-align: left;">Duplicate or rejected requests</td>
+<td style="text-align: left;">Idempotency key, request validation, merchant configuration</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Authenticate</strong></td>
+<td style="text-align: left;">Drop-offs, OTP or PIN timeouts</td>
+<td style="text-align: left;">Redirect and callback flow, method or issuer concentration</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Authorize</strong></td>
+<td style="text-align: left;">Success-rate dip, rise in declines</td>
+<td style="text-align: left;">Response codes, gateway and issuer split, routing changes</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Capture</strong></td>
+<td style="text-align: left;">Authorized but never captured</td>
+<td style="text-align: left;">Capture mode, expiry window, capture API responses</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Settle</strong></td>
+<td style="text-align: left;">Delayed or short payout</td>
+<td style="text-align: left;">Settlement reports, fees, refunds, cut-off timing</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Reconcile</strong></td>
+<td style="text-align: left;">Status mismatch between systems</td>
+<td style="text-align: left;">Webhook delivery, status API, ledger and settlement records</td>
+</tr>
+</tbody>
+</table>
+<p><em>This is a general card-style view. Stages differ by payment method.</em></p>
+</details>
+<details>
+<summary><b>Transaction state map</b></summary>
+<p><br></p>
+<pre class="mermaid">stateDiagram-v2
+    direction LR
+    [*] --&gt; Created
+    Created --&gt; Authenticating
+    Authenticating --&gt; Authorized: approved
+    Authenticating --&gt; Pending: no final response
+    Authenticating --&gt; Failed: declined
+    Pending --&gt; Authorized: confirmed success
+    Pending --&gt; Failed: confirmed failure
+    Authorized --&gt; Captured
+    Authorized --&gt; Voided
+    Captured --&gt; Settled
+    Captured --&gt; Refunded
+    Settled --&gt; Reconciled
+</pre>
+<p>A pending transaction is not a failed one. Its final state should come from a verified webhook or status check.</p>
+</details>
+<h2>🛡️ Payment reliability</h2>
+<p><picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/v4/capabilities-dark-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v4/capabilities-dark.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v4/capabilities-light-mobile.svg">
+  <img src="./assets/v4/capabilities-light.svg" width="100%" alt="Detect anomalies, investigate transaction states, coordinate with partners and engineering, and automate evidence workflows">
+</picture></p>
+<p><strong>Concepts I look through:</strong> <code>Orchestration</code> <code>Routing</code> <code>Idempotency</code> <code>Webhooks</code> <code>Retries</code> <code>Settlement</code> <code>Reconciliation</code></p>
+<h2>🔎 How I investigate</h2>
+<p><picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/v4/playbook-dark-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v4/playbook-dark.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v4/playbook-light-mobile.svg">
+  <img src="./assets/v4/playbook-light.svg" width="100%" alt="Investigation playbook: frame the problem, reconstruct the evidence, test the explanation, drive closure">
+</picture></p>
+<h2>🛠️ Technical toolkit</h2>
+<p><picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/v4/toolkit-dark-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v4/toolkit-dark.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v4/toolkit-light-mobile.svg">
+  <img src="./assets/v4/toolkit-light.svg" width="100%" alt="Reliability and data: Python, BigQuery, PostgreSQL, MongoDB, MySQL, incident triage, transaction analysis. Application engineering: JavaScript, Node.js, Express, React, Angular, Ionic, REST APIs, JWT. Cloud and delivery: AWS, Azure, Google Cloud, Git, GitHub, Postman.">
+</picture></p>
+<h2>🗓️ Experience</h2>
+<p><picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/v4/journey-dark-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v4/journey-dark.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v4/journey-light-mobile.svg">
+  <img src="./assets/v4/journey-light.svg" width="100%" alt="Experience: Product Solution Engineer at Juspay since July 2025; intern at Juspay January to June 2025; Full-stack Developer Intern at Ticket Buddy; Full-stack Developer at Tecnonauts; earlier programs at PwC Cloud and Digital Launchpad, Shocals Enterprises, NinjaBytes and TechnoHacks EduTech">
+</picture></p>
+<h2>🎓 Education and credentials</h2>
+<p><strong>B.Tech, Information Technology</strong> · St. Joseph’s College of Engineering · 2021–2025</p>
+<p><code>GitHub Foundations</code> <code>Microsoft Azure Fundamentals (AZ-900)</code> <code>IBM Full Stack Software Developer</code> <code>Google Cloud Computing Foundations · NPTEL Top 5%</code> <code>Cisco Networking Basics</code></p>
+<h2>🧩 Problem solving</h2>
+<div align="center">
+<p><strong>650+ problems solved on LeetCode</strong>, practicing the analysis and edge-case thinking that reliability work needs.</p>
+<p><a href="https://leetcode.com/u/sarishrv/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/sarishrv?font=Inter&amp;animation=false&amp;theme=dark">
+  <img src="https://leetcard.jacoblin.cool/sarishrv?font=Inter&amp;animation=false&amp;theme=light" width="500" alt="Live LeetCode statistics for Sarish R V">
+</picture>
+</a></p>
+<h2>🤝 Let’s connect</h2>
+<p><a href="https://www.linkedin.com/in/sarishrv/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/btn-linkedin-dark.svg"><img src="./assets/v4/btn-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>
+<a href="https://github.com/rvsarish"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/btn-github-dark.svg"><img src="./assets/v4/btn-github-light.svg" height="44" alt="GitHub"></picture></a>
+<a href="https://leetcode.com/u/sarishrv/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/btn-leetcode-dark.svg"><img src="./assets/v4/btn-leetcode-light.svg" height="44" alt="LeetCode"></picture></a></p>
+</div></main>
+<script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:matchMedia("(prefers-color-scheme: dark)").matches?"dark":"default"});</script>

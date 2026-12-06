@@ -1,81 +1,134 @@
-# Sarish R V
+<div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/v2/hero-dark-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/v2/hero-dark.svg">
-  <source media="(max-width: 640px)" srcset="./assets/v2/hero-mobile.svg">
-  <img src="./assets/v2/hero.svg" width="100%" alt="">
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/v4/hero-dark-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v4/hero-dark.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v4/hero-light-mobile.svg">
+  <img src="./assets/v4/hero-light.svg" width="100%" alt="Sarish R V, Product Solution Engineer at Juspay, Business Reliability Engineering, Bengaluru">
 </picture>
 
-## Current focus
+<a href="https://www.linkedin.com/in/sarishrv/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/btn-linkedin-dark.svg"><img src="./assets/v4/btn-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>
+<a href="https://github.com/rvsarish"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/btn-github-dark.svg"><img src="./assets/v4/btn-github-light.svg" height="44" alt="GitHub"></picture></a>
+<a href="https://leetcode.com/u/sarishrv/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/btn-leetcode-dark.svg"><img src="./assets/v4/btn-leetcode-light.svg" height="44" alt="LeetCode"></picture></a>
 
-I’m a **Product Solution Engineer at Juspay**, based in Bengaluru, working in **Business Reliability Engineering (BRE)**. I investigate merchant payment anomalies, reconstruct transaction behavior, and coordinate resolution with payment partners and engineering teams.
+</div>
 
-- **Payment reliability triage:** Investigate success-rate changes, volume anomalies, and failures across payment methods and dependencies.
-- **Production incident analysis:** Use transaction timelines and system evidence to distinguish technical failures from valid asynchronous or lifecycle behavior.
-- **Escalation and closure:** Coordinate with payment partners and engineering teams, communicate findings, and track issues through resolution.
-- **Analysis and automation:** Build Python and BigQuery workflows that extract and organize transaction evidence for investigation.
+## 👋 About me
 
-## Selected research
+I’m a **Product Solution Engineer at Juspay** in **Business Reliability Engineering**. I investigate merchant payment anomalies, reconstruct transaction behavior, and coordinate resolution with payment partners and engineering teams. My full-stack background helps me follow a problem across APIs, services and data stores.
 
-**[Enhanced E-Waste Classification Through Masked Generative Transformers](https://ieeexplore.ieee.org/document/11040702)**<br>
-IEEE Xplore · 6th International Conference on Innovative Trends in Information Technology (ICITIIT 2025)
+## 💳 Payment lifecycle
 
-Co-authored research exploring masked generative transformers for noisy or partially obscured e-waste images. The approach learns to reconstruct missing visual information to support component classification.
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/v4/lifecycle-dark-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v4/lifecycle-dark.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v4/lifecycle-light-mobile.svg">
+  <img src="./assets/v4/lifecycle-light.svg" width="100%" alt="Payment lifecycle: initiate, authenticate, authorize, capture, settle, reconcile">
+</picture>
 
-## How I investigate
+<details>
+<summary><b>What can go wrong at each stage, and what to check</b></summary>
+<br>
 
-1. **Frame the problem.** Establish expected lifecycle behavior, then scope the affected payment stages, methods, and dependencies.
-2. **Reconstruct the evidence.** Correlate identifiers, timestamps, and state changes across system boundaries while separating observations from hypotheses.
-3. **Test the explanation.** Look for evidence that challenges the leading theory and narrow the behavior to a responsible boundary.
-4. **Drive closure.** Bring in the appropriate owner, communicate impact and uncertainty, confirm the outcome, and record follow-up work.
+| Stage | Typical symptom | First checks |
+|:--|:--|:--|
+| **Initiate** | Duplicate or rejected requests | Idempotency key, request validation, merchant configuration |
+| **Authenticate** | Drop-offs, OTP or PIN timeouts | Redirect and callback flow, method or issuer concentration |
+| **Authorize** | Success-rate dip, rise in declines | Response codes, gateway and issuer split, routing changes |
+| **Capture** | Authorized but never captured | Capture mode, expiry window, capture API responses |
+| **Settle** | Delayed or short payout | Settlement reports, fees, refunds, cut-off timing |
+| **Reconcile** | Status mismatch between systems | Webhook delivery, status API, ledger and settlement records |
 
-## Technical foundation
+*This is a general card-style view. Stages differ by payment method.*
 
-**Reliability and data analysis**<br>
-Python · BigQuery · Transaction analysis · Incident triage · PostgreSQL · MongoDB · MySQL
+</details>
 
-**Application engineering**<br>
-JavaScript · Node.js · Express · React · REST APIs · JWT
+<details>
+<summary><b>Transaction state map</b></summary>
+<br>
 
-**Cloud and additional experience**<br>
-AWS · Microsoft Azure · Google Cloud · Angular · Ionic · Git · GitHub · Postman
+```mermaid
+stateDiagram-v2
+    direction LR
+    [*] --> Created
+    Created --> Authenticating
+    Authenticating --> Authorized: approved
+    Authenticating --> Pending: no final response
+    Authenticating --> Failed: declined
+    Pending --> Authorized: confirmed success
+    Pending --> Failed: confirmed failure
+    Authorized --> Captured
+    Authorized --> Voided
+    Captured --> Settled
+    Captured --> Refunded
+    Settled --> Reconciled
+```
 
-My full-stack foundation helps me investigate behavior across APIs, services, and data stores; my reliability work adds the operational discipline needed to explain anomalies and coordinate their resolution.
+A pending transaction is not a failed one. Its final state should come from a verified webhook or status check.
 
-## Experience
+</details>
 
-**Juspay · Product Solution Engineer**<br>
-Jul 2025 — Present · Business Reliability Engineering · Bengaluru
+## 🛡️ Payment reliability
 
-**Juspay · Product Solution Engineer Intern**<br>
-Jan 2025 — Jun 2025 · Bengaluru<br>
-Payment incident investigation · Transaction analysis
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/v4/capabilities-dark-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v4/capabilities-dark.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v4/capabilities-light-mobile.svg">
+  <img src="./assets/v4/capabilities-light.svg" width="100%" alt="Detect anomalies, investigate transaction states, coordinate with partners and engineering, and automate evidence workflows">
+</picture>
 
-**Ticket Buddy · Full-stack Developer · Internship**<br>
-Oct 2024 — Jan 2025<br>
-MERN applications · Backend services · UI improvements · AWS · Google Cloud
+**Concepts I look through:** `Orchestration` `Routing` `Idempotency` `Webhooks` `Retries` `Settlement` `Reconciliation`
 
-**Tecnonauts Technology Services · Full-stack Developer**<br>
-Jun — Jul 2024<br>
-React interfaces · Backend API integrations · Node.js · PostgreSQL · Azure
+## 🔎 How I investigate
 
-**Earlier roles · 2023–2024**<br>
-PwC Cloud &amp; Digital Launchpad · Shocals Enterprises · NinjaBytes · TechnoHacks EduTech<br>
-Cloud and software programs · Web applications · REST APIs · Frontend and backend integrations
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/v4/playbook-dark-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v4/playbook-dark.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v4/playbook-light-mobile.svg">
+  <img src="./assets/v4/playbook-light.svg" width="100%" alt="Investigation playbook: frame the problem, reconstruct the evidence, test the explanation, drive closure">
+</picture>
 
-## Education and credentials
+## 🛠️ Technical toolkit
 
-**B.Tech, Information Technology**<br>
-St. Joseph’s College of Engineering · 2021–2025
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/v4/toolkit-dark-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v4/toolkit-dark.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v4/toolkit-light-mobile.svg">
+  <img src="./assets/v4/toolkit-light.svg" width="100%" alt="Reliability and data: Python, BigQuery, PostgreSQL, MongoDB, MySQL, incident triage, transaction analysis. Application engineering: JavaScript, Node.js, Express, React, Angular, Ionic, REST APIs, JWT. Cloud and delivery: AWS, Azure, Google Cloud, Git, GitHub, Postman.">
+</picture>
 
-**Problem-solving**<br>
-[650+ problems solved on LeetCode](https://leetcode.com/u/sarishrv/)
+## 🗓️ Experience
 
-**Selected credentials**<br>
-GitHub Foundations · Microsoft Azure Fundamentals (AZ-900) · IBM Full Stack Software Developer<br>
-Google Cloud Computing Foundations, NPTEL — Top 5% · Cisco Networking Basics
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/v4/journey-dark-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v4/journey-dark.svg">
+  <source media="(max-width: 640px)" srcset="./assets/v4/journey-light-mobile.svg">
+  <img src="./assets/v4/journey-light.svg" width="100%" alt="Experience: Product Solution Engineer at Juspay since July 2025; intern at Juspay January to June 2025; Full-stack Developer Intern at Ticket Buddy; Full-stack Developer at Tecnonauts; earlier programs at PwC Cloud and Digital Launchpad, Shocals Enterprises, NinjaBytes and TechnoHacks EduTech">
+</picture>
 
-## Connect
+## 🎓 Education and credentials
 
-[LinkedIn](https://www.linkedin.com/in/sarishrv/) · [GitHub](https://github.com/rvsarish) · [LeetCode](https://leetcode.com/u/sarishrv/)
+**B.Tech, Information Technology** · St. Joseph’s College of Engineering · 2021–2025
+
+`GitHub Foundations` `Microsoft Azure Fundamentals (AZ-900)` `IBM Full Stack Software Developer` `Google Cloud Computing Foundations · NPTEL Top 5%` `Cisco Networking Basics`
+
+## 🧩 Problem solving
+
+<div align="center">
+
+**650+ problems solved on LeetCode**, practicing the analysis and edge-case thinking that reliability work needs.
+
+<a href="https://leetcode.com/u/sarishrv/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/sarishrv?font=Inter&amp;animation=false&amp;theme=dark">
+  <img src="https://leetcard.jacoblin.cool/sarishrv?font=Inter&amp;animation=false&amp;theme=light" width="500" alt="Live LeetCode statistics for Sarish R V">
+</picture>
+</a>
+
+## 🤝 Let’s connect
+
+<a href="https://www.linkedin.com/in/sarishrv/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/btn-linkedin-dark.svg"><img src="./assets/v4/btn-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>
+<a href="https://github.com/rvsarish"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/btn-github-dark.svg"><img src="./assets/v4/btn-github-light.svg" height="44" alt="GitHub"></picture></a>
+<a href="https://leetcode.com/u/sarishrv/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v4/btn-leetcode-dark.svg"><img src="./assets/v4/btn-leetcode-light.svg" height="44" alt="LeetCode"></picture></a>
+
+</div>
