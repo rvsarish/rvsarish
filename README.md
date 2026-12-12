@@ -29,21 +29,6 @@ I'm a **Product Solution Engineer at Juspay**. I investigate merchant-reported i
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
-## 🧩 Problem solving
-
-**650+ problems solved on LeetCode** — the analysis and edge-case thinking that engineering work needs.
-
-<div align="center">
-
-<a href="https://leetcode.com/u/sarishrv/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/sarishrv?font=Inter&amp;animation=false&amp;theme=dark">
-  <img src="https://leetcard.jacoblin.cool/sarishrv?font=Inter&amp;animation=false&amp;theme=light" width="420" alt="Live LeetCode statistics card for sarishrv: total problems solved with Easy, Medium and Hard breakdowns and ranking.">
-</picture>
-</a>
-
-</div>
-
 ## 📫 Reach out
 
 <div align="center">
