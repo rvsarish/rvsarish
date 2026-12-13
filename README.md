@@ -1,130 +1,149 @@
 <div align="center">
 
-<picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme:dark)" srcset="./assets/hero-dark-mobile.svg">
-  <source media="(max-width: 640px)" srcset="./assets/hero-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" width="100%" alt="Profile banner for Sarish R V — Product Solution Engineer at Juspay, Business Reliability Engineering, Bengaluru, India. Tagline: I trace payment anomalies from the first signal to a confirmed resolution. Topic chips: Payments, Reliability, Data. Illustrative transaction trace showing six payment states: initiated (request accepted), authenticated (customer authenticated), authorised (issuer approved), captured (funds captured), settled (settlement received), reconciled (records match).">
-</picture>
+<!-- ==================== HERO ==================== -->
 
-<a href="https://www.linkedin.com/in/sarishrv/"><picture><source media="(max-width: 640px) and (prefers-color-scheme:dark)" srcset="./assets/btn-linkedin-dark-mobile.svg"><source media="(max-width: 640px)" srcset="./assets/btn-linkedin-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><img src="./assets/btn-linkedin-light.svg" height="44" alt="LinkedIn profile link button for Sarish R V (linkedin.com/in/sarishrv)"></picture></a> <a href="https://github.com/rvsarish"><picture><source media="(max-width: 640px) and (prefers-color-scheme:dark)" srcset="./assets/btn-github-dark-mobile.svg"><source media="(max-width: 640px)" srcset="./assets/btn-github-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg"><img src="./assets/btn-github-light.svg" height="44" alt="GitHub profile link button for Sarish R V (github.com/rvsarish)"></picture></a> <a href="https://leetcode.com/u/sarishrv/"><picture><source media="(max-width: 640px) and (prefers-color-scheme:dark)" srcset="./assets/btn-leetcode-dark-mobile.svg"><source media="(max-width: 640px)" srcset="./assets/btn-leetcode-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-leetcode-dark.svg"><img src="./assets/btn-leetcode-light.svg" height="44" alt="LeetCode profile link button for Sarish R V (leetcode.com/u/sarishrv)"></picture></a>
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:080B24,20:172554,45:312E81,70:7C3AED,100:06B6D4&text=SARISH%20R%20V&fontColor=FFFFFF&fontSize=65&fontAlignY=38&animation=twinkling&desc=PRODUCT%20SOLUTION%20ENGINEER%20%40%20JUSPAY&descSize=17&descAlignY=60&descColor=BAE6FD"
+  width="100%"
+  alt="Sarish R V — Product Solution Engineer at Juspay"
+/>
+<br/>
+<img
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+reliable+payment+experiences;Monitoring+and+resolving+production+issues;Automating+operations+through+internal+tools;Focused+on+root+cause+and+system+reliability"
+  alt="Building reliable payment experiences | Production monitoring | Automation | System reliability"
+/>
+<br/>
+<a href="https://github.com/rvsarish"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/></a>
+<a href="https://www.linkedin.com/in/sarishrv/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/></a>
+<a href="https://leetcode.com/u/sarishrv/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile"/></a>
+<a href="https://rvsarish.github.io/sarishrv/"><img src="https://img.shields.io/badge/Portfolio-Explore-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Portfolio"/></a>
+<br/><br/>
+📍 Bengaluru, India · 💼 Juspay · 💳 Payment Systems
 
 </div>
 
-## 👋 About me
+---
 
-I’m a **Product Solution Engineer at Juspay** in **Business Reliability Engineering**. I investigate merchant payment anomalies, reconstruct transaction behaviour, and coordinate resolution with payment partners and engineering teams. My full-stack background helps me follow a problem across APIs, services and data stores.
+## 👨‍💻 About Me
 
-## 💳 Payment lifecycle
+Hi! I'm **Sarish R V**, a Product Solution Engineer at **Juspay**, working at the intersection of payment systems, production reliability, and engineering operations.
 
-<picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme:dark)" srcset="./assets/lifecycle-dark-mobile.svg">
-  <source media="(max-width: 640px)" srcset="./assets/lifecycle-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/lifecycle-dark.svg">
-  <img src="./assets/lifecycle-light.svg" width="100%" alt="Payment lifecycle diagram with six numbered stages: 1 Initiate — order and payment request; 2 Authenticate — 3DS, OTP or UPI PIN; 3 Authorise — issuer approves or declines; 4 Capture — merchant captures the funds (cards); 5 Settle — settled to merchant bank account; 6 Reconcile — records matched across systems.">
-</picture>
+My work revolves around ensuring reliable payment experiences through proactive monitoring, production incident investigation, root cause analysis, and cross-functional collaboration.
 
-<details>
-<summary><b>What can go wrong at each stage, and what to check</b></summary>
-<br>
+I enjoy going beyond immediate fixes — understanding why something broke, identifying opportunities for improvement, and building internal tools and automation that make engineering workflows more efficient.
 
-| Stage | Typical symptom | First checks |
-|:--|:--|:--|
-| **Initiate** | Duplicate or rejected requests | Idempotency key, request validation, merchant configuration |
-| **Authenticate** | Drop-offs, OTP or PIN timeouts | Redirect and callback flow, method or issuer concentration |
-| **Authorise** | Success-rate dip, rise in declines | Response codes, gateway and issuer split, routing changes |
-| **Capture** | Authorised but never captured | Capture mode, expiry window, capture API responses |
-| **Settle** | Delayed or short settlement | Settlement reports, fees, refunds, cut-off timing |
-| **Reconcile** | Status mismatch between systems | Webhook delivery, status API, ledger and settlement records |
+**What drives me:**
 
-*This is a general card-style view. Stages differ by payment method.*
+- 🔍 Identifying issues before they become bigger problems.
+- 🛠️ Building tools that eliminate repetitive operational work.
+- ⚡ Improving system reliability and operational efficiency.
+- 🧠 Understanding root causes instead of relying on temporary fixes.
+- 🤝 Collaborating with engineering and product teams to solve complex problems.
 
-</details>
+---
 
-<details>
-<summary><b>Transaction state map</b></summary>
-<br>
+## ⚡ What I Do
 
-```mermaid
-stateDiagram-v2
-    direction TB
-    [*] --> Created
-    Created --> Authenticating
-    Authenticating --> Authorised: approved
-    Authenticating --> Pending: no final response
-    Authenticating --> Failed: declined
-    Pending --> Authorised: confirmed success
-    Pending --> Failed: confirmed failure
-    Authorised --> Captured
-    Authorised --> Voided
-    Captured --> Settled
-    Captured --> Refunded
-    Settled --> Reconciled
-```
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔍 Proactive Monitoring</h3>
+      Monitoring payment systems, identifying anomalies, analyzing trends, and detecting potential production issues.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚀 Production Reliability</h3>
+      Investigating production incidents, performing root cause analysis, and driving issues through to resolution.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛠️ Internal Tooling &amp; Automation</h3>
+      Developing internal tools and automation to streamline investigations, reduce manual effort, and improve operational workflows.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤝 Cross-functional Collaboration</h3>
+      Working with product and engineering teams to troubleshoot issues, identify improvements, and prevent recurring incidents.
+    </td>
+  </tr>
+</table>
 
-A pending transaction is not a failed one. Its final state should come from a verified webhook or status check.
+---
 
-</details>
+## 🧰 Tech Stack &amp; Tools
 
-## 🛡️ Payment reliability
+Technologies and tools I work with across development, backend systems, databases, and observability.
 
-<picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme:dark)" srcset="./assets/capabilities-dark-mobile.svg">
-  <source media="(max-width: 640px)" srcset="./assets/capabilities-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/capabilities-dark.svg">
-  <img src="./assets/capabilities-light.svg" width="100%" alt="Payment reliability workflow with four numbered cards: 01 Detect — spot success-rate shifts and volume anomalies across payment methods and dependencies; 02 Investigate — reconstruct transaction states from identifiers, timestamps and system evidence; 03 Coordinate — bring in payment partners and engineering owners and communicate impact clearly; 04 Automate — build Python and BigQuery workflows that extract and organise transaction evidence.">
-</picture>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,rust,nodejs,express,react,postgres,mongodb,git,postman&perline=6&theme=dark" alt="Python, JavaScript, Rust, Node.js, Express, React, PostgreSQL, MongoDB, Git, Postman"/>
+</div>
 
-**Concepts I look through:** `Orchestration` `Routing` `Idempotency` `Webhooks` `Retries` `Settlement` `Reconciliation`
+**Monitoring &amp; Observability**
 
-## 🔎 How I investigate
+<div align="center">
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"/>
+  <img src="https://img.shields.io/badge/VictoriaLogs-2944B4?style=flat-square&logo=victoriametrics&logoColor=white" alt="VictoriaLogs"/>
+  <img src="https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white" alt="OpenSearch"/>
+  <img src="https://img.shields.io/badge/Kibana-00BFB3?style=flat-square&logo=kibana&logoColor=white" alt="Kibana"/>
+</div>
 
-<picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme:dark)" srcset="./assets/playbook-dark-mobile.svg">
-  <source media="(max-width: 640px)" srcset="./assets/playbook-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/playbook-dark.svg">
-  <img src="./assets/playbook-light.svg" width="100%" alt="Investigation playbook with four numbered steps: 01 Frame — set the expected lifecycle behaviour, then scope affected stages, methods and dependencies; 02 Reconstruct — correlate events across system boundaries, keeping observations apart from hypotheses; 03 Test — look for evidence against the leading theory and narrow it to a responsible boundary; 04 Close — engage the right owner, confirm the outcome and record the follow-up work.">
-</picture>
+---
 
-## 🛠️ Technical toolkit
+## 💳 Understanding Payment Systems
 
-<picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme:dark)" srcset="./assets/toolkit-dark-mobile.svg">
-  <source media="(max-width: 640px)" srcset="./assets/toolkit-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit-dark.svg">
-  <img src="./assets/toolkit-light.svg" width="100%" alt="Technical toolkit in three groups. Reliability and data: Python, BigQuery, PostgreSQL, MongoDB, MySQL, incident triage, transaction analysis. Application engineering: JavaScript, Node.js, Express, React, Angular, Ionic, REST APIs, JWT. Cloud and delivery: AWS, Azure, Google Cloud, Git, GitHub, Postman.">
-</picture>
+Payment systems involve multiple components working together to deliver a seamless transaction experience.
 
-## 🗓️ Experience
+Here's a simplified representation of a typical card payment lifecycle:
 
-<picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme:dark)" srcset="./assets/journey-dark-mobile.svg">
-  <source media="(max-width: 640px)" srcset="./assets/journey-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/journey-dark.svg">
-  <img src="./assets/journey-light.svg" width="100%" alt="Experience timeline with five entries: Jul 2025 – Present, Product Solution Engineer at Juspay, Business Reliability Engineering, Bengaluru; Jan – Jun 2025, Product Solution Engineer Intern at Juspay, payment incident investigation and transaction analysis; Oct 2024 – Jan 2025, Full-stack Developer Intern at Ticket Buddy, MERN, backend services, UI, AWS and Google Cloud; Jun – Jul 2024, Full-stack Developer at Tecnonauts Technology Services, React, Node.js, PostgreSQL, Azure; 2023 – 2024, earlier programs and roles at PwC Cloud & Digital Launchpad, Shocals, NinjaBytes, TechnoHacks.">
-</picture>
+<p align="center">
+  <img src="assets/payment-flow.svg" alt="Card payment lifecycle: authorization, capture, clearing, settlement" width="800">
+  <br/>
+  <sub>A simplified conceptual flow. Actual payment routing and processing vary by payment method, provider, and integration.</sub>
+</p>
 
-## 🎓 Education and credentials
+---
 
-**B.Tech, Information Technology** · St. Joseph’s College of Engineering · 2021–2025
+## 📊 GitHub Analytics
 
-`GitHub Foundations` `Microsoft Azure Fundamentals (AZ-900)` `IBM Full Stack Software Developer` `Google Cloud Computing Foundations · NPTEL Top 5%` `Cisco Networking Basics`
+<table align="center">
+  <tr>
+    <td align="center" width="60%">
+      <a href="https://github.com/rvsarish?tab=overview"><img height="105" src="https://github-readme-stats.vercel.app/api?username=rvsarish&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400&v=3" alt="GitHub stats — stars, commits, PRs and issues"/></a>
+    </td>
+    <td align="center" width="40%">
+      <a href="https://github.com/rvsarish?tab=repositories"><img height="105" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rvsarish&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400&v=3" alt="Most used languages"/></a>
+    </td>
+  </tr>
+</table>
 
-## 🧩 Problem solving
+<p align="center">
+  <a href="https://github.com/rvsarish"><img height="150" src="https://streak-stats.demolab.com?user=rvsarish&theme=tokyonight&hide_border=true&v=3" alt="Current contribution streak"/></a>
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with people passionate about:
+
+- Payment infrastructure and fintech.
+- Backend engineering and distributed systems.
+- Developer tools and automation.
+- Production engineering and system reliability.
 
 <div align="center">
 
-**650+ problems solved on LeetCode**, practicing the analysis and edge-case thinking that reliability work needs.
-
-<a href="https://leetcode.com/u/sarishrv/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/sarishrv?font=Inter&amp;animation=false&amp;theme=dark">
-  <img src="https://leetcard.jacoblin.cool/sarishrv?font=Inter&amp;animation=false&amp;theme=light" width="500" alt="Live LeetCode statistics card for sarishrv: total problems solved shown as a ring counter, with Easy, Medium and Hard difficulty breakdowns and ranking. Values update live from LeetCode; open the profile for current numbers.">
-</picture>
-</a>
-
-## 🤝 Let’s connect
-
-<a href="https://www.linkedin.com/in/sarishrv/"><picture><source media="(max-width: 640px) and (prefers-color-scheme:dark)" srcset="./assets/btn-linkedin-dark-mobile.svg"><source media="(max-width: 640px)" srcset="./assets/btn-linkedin-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><img src="./assets/btn-linkedin-light.svg" height="44" alt="LinkedIn profile link button for Sarish R V (linkedin.com/in/sarishrv)"></picture></a> <a href="https://github.com/rvsarish"><picture><source media="(max-width: 640px) and (prefers-color-scheme:dark)" srcset="./assets/btn-github-dark-mobile.svg"><source media="(max-width: 640px)" srcset="./assets/btn-github-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg"><img src="./assets/btn-github-light.svg" height="44" alt="GitHub profile link button for Sarish R V (github.com/rvsarish)"></picture></a> <a href="https://leetcode.com/u/sarishrv/"><picture><source media="(max-width: 640px) and (prefers-color-scheme:dark)" srcset="./assets/btn-leetcode-dark-mobile.svg"><source media="(max-width: 640px)" srcset="./assets/btn-leetcode-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-leetcode-dark.svg"><img src="./assets/btn-leetcode-light.svg" height="44" alt="LeetCode profile link button for Sarish R V (leetcode.com/u/sarishrv)"></picture></a>
+<a href="https://github.com/rvsarish"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/></a>
+<a href="https://www.linkedin.com/in/sarishrv/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="https://leetcode.com/u/sarishrv/"><img src="https://img.shields.io/badge/LeetCode-Explore-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile"/></a>
+<a href="https://rvsarish.github.io/sarishrv/"><img src="https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Portfolio"/></a>
+<br/><br/>
+<strong>Building better systems, one problem at a time. 🚀</strong>
+<br/>
+<sub>Thanks for visiting my profile! Have a great day.</sub>
 
 </div>
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:06B6D4,30:2563EB,65:6D28D9,100:090E2B&animation=twinkling"
+  width="100%"
+  alt="Animated gradient footer"
+/>

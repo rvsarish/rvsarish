@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Card payment lifecycle: authorization, capture, clearing, settlement">
+  <defs>
+    <linearGradient id="prog" x1="130" y1="0" x2="760" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="0.34" stop-color="#bc8cff"/>
+      <stop offset="0.67" stop-color="#39d0d8"/>
+      <stop offset="1" stop-color="#3fb950"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#79c0ff" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#79c0ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+    <style>
+      .t { font-family: ui-sans-serif, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 16px; font-weight: 700; letter-spacing: 3px; fill: #e6edf3; }
+      .sub { font-size: 12px; fill: #7d8590; }
+      .chip { font-size: 10px; font-weight: 700; letter-spacing: 1px; fill: #3fb950; }
+      .name { font-size: 13.5px; font-weight: 700; fill: #e6edf3; }
+      .cap { font-size: 10.5px; fill: #7d8590; }
+      .rail { font-size: 10px; letter-spacing: 1.5px; fill: #59626e; }
+      .foot { font-size: 10px; letter-spacing: 2.5px; fill: #66707c; }
+      .ico { fill: none; stroke: #c9d1d9; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+      .ride { animation: ride 14s linear infinite; }
+      @keyframes ride {
+        0% { transform: translateX(0); }
+        85.714% { transform: translateX(630px); }
+        100% { transform: translateX(630px); }
+      }
+      .prog { stroke-dasharray: 630; animation: fill 14s linear infinite; }
+      @keyframes fill {
+        0% { stroke-dashoffset: 630; }
+        85.714% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .ring { animation: ring 14s linear infinite; }
+      .r2 { animation-delay: 4s; }
+      .r3 { animation-delay: 8s; }
+      .r4 { animation-delay: 12s; }
+      @keyframes ring {
+        0% { opacity: 0; }
+        3% { opacity: 1; }
+        22% { opacity: 1; }
+        28% { opacity: 0; }
+        100% { opacity: 0; }
+      }
+      .halo { transform-box: fill-box; transform-origin: center; animation: haloPulse 14s linear infinite; }
+      .h2 { animation-delay: 4s; }
+      .h3 { animation-delay: 8s; }
+      .h4 { animation-delay: 12s; }
+      @keyframes haloPulse {
+        0% { opacity: 0.55; transform: scale(1); }
+        28% { opacity: 0; transform: scale(1.5); }
+        100% { opacity: 0; transform: scale(1.5); }
+      }
+      .breathe { animation: breathe 2.4s ease-in-out infinite; }
+      @keyframes breathe { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      .orb { transform-box: fill-box; transform-origin: center; }
+      .o1 { animation: drift 11s ease-in-out infinite alternate; }
+      .o2 { animation: drift 14s ease-in-out infinite alternate-reverse; }
+      .o3 { animation: drift 17s ease-in-out infinite alternate; }
+      @keyframes drift { from { transform: translate(0, 0); } to { transform: translate(22px, -16px); } }
+    </style>
+  </defs>
+
+  <!-- background -->
+  <rect x="0.5" y="0.5" width="899" height="519" rx="24" fill="#05070c" stroke="#1a2230"/>
+  <g filter="url(#soft)">
+    <circle class="orb o1" cx="140" cy="80" r="130" fill="#1f6feb" opacity="0.20"/>
+    <circle class="orb o2" cx="800" cy="110" r="120" fill="#8957e5" opacity="0.16"/>
+    <circle class="orb o3" cx="460" cy="540" r="150" fill="#12b886" opacity="0.11"/>
+  </g>
+
+  <!-- glass panel -->
+  <rect x="24" y="24" width="852" height="472" rx="18" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.07"/>
+
+  <!-- header -->
+  <text class="t title" x="52" y="70">PAYMENT LIFECYCLE</text>
+  <text class="t sub" x="52" y="92">₹ 1,240.00 · card •••• 8842 · what happens after the tap</text>
+  <g>
+    <rect x="652" y="50" width="204" height="30" rx="15" fill="#3fb950" fill-opacity="0.08" stroke="#3fb950" stroke-opacity="0.35"/>
+    <circle class="breathe" cx="671" cy="65" r="4" fill="#3fb950"/>
+    <text class="t chip" x="684" y="69">APPROVED · AUTH 8F3K2L</text>
+  </g>
+
+  <!-- track -->
+  <line x1="130" y1="230" x2="760" y2="230" stroke="#ffffff" stroke-opacity="0.10" stroke-width="3" stroke-linecap="round"/>
+  <line class="prog" x1="130" y1="230" x2="760" y2="230" stroke="url(#prog)" stroke-width="3" stroke-linecap="round"/>
+  <g class="ride">
+    <circle cx="130" cy="230" r="12" fill="url(#glow)"/>
+    <circle cx="130" cy="230" r="4.5" fill="#eaf3ff"/>
+  </g>
+
+  <!-- 01 · Authorization -->
+  <g transform="translate(130,230)">
+    <circle class="halo" r="30" fill="none" stroke="#58a6ff" stroke-width="1.6"/>
+    <circle r="30" fill="#ffffff" fill-opacity="0.03" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+    <circle class="ring" r="30" fill="#58a6ff" fill-opacity="0.10" stroke="#58a6ff" stroke-width="2.2"/>
+    <g class="ico">
+      <path d="M0 -17 L14 -11 V1 C14 11 7 17 0 21 C-7 17 -14 11 -14 1 V-11 Z"/>
+      <path d="M-7 1 L-2 6 L8 -6"/>
+    </g>
+  </g>
+  <text class="t name" x="130" y="288" text-anchor="middle">Authorization</text>
+  <text class="t cap" x="130" y="310" text-anchor="middle">Issuer approves · funds on hold</text>
+  <text class="t cap" x="130" y="326" text-anchor="middle">auth code · response 00</text>
+
+  <!-- 02 · Capture -->
+  <g transform="translate(340,230)">
+    <circle class="halo h2" r="30" fill="none" stroke="#bc8cff" stroke-width="1.6"/>
+    <circle r="30" fill="#ffffff" fill-opacity="0.03" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+    <circle class="ring r2" r="30" fill="#bc8cff" fill-opacity="0.10" stroke="#bc8cff" stroke-width="2.2"/>
+    <g class="ico">
+      <path d="M0 -16 V-2"/>
+      <path d="M-6 -8 L0 -2 L6 -8"/>
+      <rect x="-14" y="2" width="28" height="16" rx="3"/>
+      <path d="M-8 10 H8"/>
+    </g>
+  </g>
+  <text class="t name" x="340" y="288" text-anchor="middle">Capture</text>
+  <text class="t cap" x="340" y="310" text-anchor="middle">Merchant claims the amount</text>
+  <text class="t cap" x="340" y="326" text-anchor="middle">full or partial</text>
+
+  <!-- 03 · Clearing -->
+  <g transform="translate(550,230)">
+    <circle class="halo h3" r="30" fill="none" stroke="#39d0d8" stroke-width="1.6"/>
+    <circle r="30" fill="#ffffff" fill-opacity="0.03" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+    <circle class="ring r3" r="30" fill="#39d0d8" fill-opacity="0.10" stroke="#39d0d8" stroke-width="2.2"/>
+    <g class="ico">
+      <path d="M-12 -7 H11"/>
+      <path d="M5 -13 L12 -7 L5 -1"/>
+      <path d="M12 7 H-11"/>
+      <path d="M-5 1 L-12 7 L-5 13"/>
+    </g>
+  </g>
+  <text class="t name" x="550" y="288" text-anchor="middle">Clearing</text>
+  <text class="t cap" x="550" y="310" text-anchor="middle">Network reconciles the txn</text>
+  <text class="t cap" x="550" y="326" text-anchor="middle">interchange + fees computed</text>
+
+  <!-- 04 · Settlement -->
+  <g transform="translate(760,230)">
+    <circle class="halo h4" r="30" fill="none" stroke="#3fb950" stroke-width="1.6"/>
+    <circle r="30" fill="#ffffff" fill-opacity="0.03" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+    <circle class="ring r4" r="30" fill="#3fb950" fill-opacity="0.10" stroke="#3fb950" stroke-width="2.2"/>
+    <g class="ico">
+      <path d="M-16 -3 L0 -15 L16 -3"/>
+      <path d="M-16 -3 H16"/>
+      <path d="M-9 1 V9"/>
+      <path d="M0 1 V9"/>
+      <path d="M9 1 V9"/>
+      <path d="M-16 13 H16"/>
+    </g>
+  </g>
+  <text class="t name" x="760" y="288" text-anchor="middle">Settlement</text>
+  <text class="t cap" x="760" y="310" text-anchor="middle">Funds reach the merchant</text>
+  <text class="t cap" x="760" y="326" text-anchor="middle">payout to the acquirer</text>
+
+  <!-- participants -->
+  <text class="t rail" x="450" y="402" text-anchor="middle">CARDHOLDER → MERCHANT → PSP / ACQUIRER → CARD NETWORK → ISSUING BANK</text>
+  <line x1="220" y1="428" x2="680" y2="428" stroke="#ffffff" stroke-opacity="0.06"/>
+
+  <!-- footer -->
+  <text class="t foot" x="450" y="462" text-anchor="middle">MONITORED · ALERTED · RESOLVED — END TO END</text>
+</svg>
